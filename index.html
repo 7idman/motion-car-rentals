@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f4ef">
+<meta name="theme-color" content="#f7f8fa">
 <meta name="description" content="MOTION Car Rentals in Asaba, Delta State. Choose self-drive or chauffeur-driven car hire and enquire directly on WhatsApp.">
 <title>MOTION — Book your drive in Asaba</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -128,10 +128,55 @@ body{background:var(--paper);font-family:var(--sans)}
  .whatsapp{width:49px;height:49px}
 }
 
+
+/* Professional colour refinement */
+:root{--paper:#f7f8fa;--white:#fff;--line:#e6e9ee;--accent:#c9d8e8;--green:#172b45;--ink:#172435;--muted:#697789}
+body{background:#f7f8fa;color:#172435}
+.header{height:82px;background:rgba(247,248,250,.94);border-bottom:1px solid #e6e9ee}
+.brand span{color:#6e8fb4}
+.nav a:hover{color:#587da5}
+.pill{background:#d9e5f0;color:#1b3048;box-shadow:0 4px 12px rgba(23,43,69,.07)}
+.pill:hover{background:#cbdbea;box-shadow:0 9px 20px rgba(23,43,69,.12)}
+.pill.dark{background:#1c3553;color:#fff}
+.pill.dark:hover{background:#294a70}
+.hero:before{background:linear-gradient(90deg,rgba(9,20,34,.78),rgba(9,20,34,.42) 55%,rgba(9,20,34,.08)),linear-gradient(0deg,rgba(9,20,34,.25),transparent 55%)}
+.hero h1 span{color:#d9e5f0}
+.eyebrow{color:#dce8f3}
+.eyebrow:before{background:#a9c1d9}
+.booking-panel:before{color:#1b2d43}
+.field label{color:#657386}
+.field select,.field input{border-color:#e1e6ed;color:#27394d;background:#fafbfd}
+.field select:focus,.field input:focus{border-color:#8ca8c7;background:#fff;box-shadow:0 0 0 3px rgba(130,163,197,.17)}
+.kicker{color:#617f9f}
+.tab{border-color:#e0e6ed;color:#5d6c7e}
+.tab.active,.tab:hover{background:#1c3553;border-color:#1c3553;color:white}
+.car-card{border-color:#e6eaf0}
+.car-type{color:#344b63}
+.car-bottom a{background:#edf2f7;color:#29435f}
+.car-bottom a:hover{background:#dce7f1}
+.arrow:hover{background:#dce7f1}
+.feature{background:#edf1f5}
+.feature-copy p{color:#657386}
+.services{background:#1c3553}
+.services .kicker{color:#b9cde0}
+.service-number{color:#c5d7e8}
+.cta{background:#dce7f1}
+.cta p{color:#52677e}
+.cta .pill{background:#1c3553;color:#fff}
+.footer{background:#14263b}
+.footer .brand span{color:#9db7d1}
+.whatsapp{background:#dce7f1;color:#1c3553}
+.modal{background:rgba(13,27,43,.58)}
+.form-grid .field input,.form-grid .field select{border-color:#e1e7ee;background:#fafbfd}
+.form-grid .field input:focus,.form-grid .field select:focus{border-color:#8ca8c7;box-shadow:0 0 0 3px rgba(130,163,197,.17)}
+.close{background:#eef2f6;color:#344a61}
+.close:hover{background:#dce7f1}
+@media(max-width:600px){.header{height:70px}}
+
 </style>
 </head>
 <body>
-<div class="topline">Premium car hire in Asaba · Self-drive and chauffeur service</div>
+
 <header class="header"><div class="wrap headrow"><a class="brand" href="#top">MOTION<span>.</span></a><nav class="nav" id="nav"><a href="#fleet">Our vehicles</a><a href="#services">Rental options</a><a href="#about">About us</a><a href="#contact">Contact</a></nav><div class="head-actions"><a class="phone" href="#contact">ASABA, DELTA STATE</a><button class="pill" data-open>Make a request <span>↗</span></button><button class="menu" id="menu" aria-label="Open navigation">☰</button></div></div></header>
 <main id="top">
 <section class="hero"><img class="hero-photo" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2400&q=90" alt="Luxury sports car on an open road"><div class="wrap hero-content"><div class="eyebrow">Your journey starts here</div><h1>Book your <span>dream drive.</span></h1><p class="hero-copy">The right car makes every arrival better. Explore our rental options in Asaba and make a request in minutes.</p><div class="hero-ctas"><button class="pill" data-open>Make a request <span>↗</span></button><a class="textlink" href="#fleet">Explore our vehicles</a></div></div><div class="hero-stamp">MOTION CAR RENTALS · DELTA STATE</div></section>
