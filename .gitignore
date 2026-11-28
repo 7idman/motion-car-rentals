@@ -1,0 +1,12 @@
+# Vercel local project settings
+.vercel
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Logs and temporary files
+*.log
+*.tmp
