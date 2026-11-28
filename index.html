@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f8fa">
 <meta name="description" content="MOTION Car Rentals in Asaba, Delta State. Choose self-drive or chauffeur-driven car hire and enquire directly on WhatsApp.">
-<title>MOTION , Book your drive in Asaba</title>
+<title>MOTION | Car Rentals in Asaba</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -217,6 +217,154 @@ body{background:#f8f8f5;color:#171c19}
 .close{background:#eff3ed;color:#294b35}
 .close:hover{background:#dce8dc}
 
+
+/* Responsive layout system: wide desktop, laptop, tablet and compact phones */
+.car-card[hidden]{display:none!important}
+img{max-width:100%}
+button,select,input{max-width:100%}
+@media(min-width:1440px){
+ .hero{height:680px}
+ .hero-content{padding-top:100px;padding-bottom:110px}
+ .booking-panel{padding:30px 34px}
+ .car-image{height:245px}
+}
+@media(max-width:1100px){
+ .wrap{width:calc(100% - 56px)}
+ .nav{gap:20px}
+ .head-actions{gap:12px}
+ .booking-panel{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .booking-panel .pill{width:100%;min-height:50px}
+ .car-card{flex-basis:calc((100% - 18px)/2)}
+ .car-image{height:205px}
+ .section{padding:86px 0}
+ .feature-grid{grid-template-columns:1fr 1fr;gap:5%}
+}
+@media(max-width:760px){
+ html{scroll-padding-top:76px}
+ .wrap{width:calc(100% - 40px)}
+ .header{height:70px}
+ .headrow{gap:12px}
+ .nav{display:none;position:absolute;top:69px;left:16px;right:16px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 45px rgba(20,35,25,.12);flex-direction:column;align-items:stretch;gap:0}
+ .nav.open{display:flex}
+ .nav a{padding:14px 12px;border-radius:10px}
+ .nav a+a{border-top:1px solid #f0f1ed}
+ .head-actions{margin-left:auto}
+ .phone{display:none}
+ .menu{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;font-size:20px;color:var(--ink)}
+ .hero{width:calc(100% - 20px);height:590px;min-height:540px;max-height:660px;border-radius:24px;align-items:flex-end}
+ .hero-photo{border-radius:24px;object-position:60% center}
+ .hero-content{padding:0 0 76px}
+ .hero h1{font-size:clamp(44px,9vw,66px);max-width:570px}
+ .hero-copy{max-width:420px}
+ .hero-stamp{right:20px;bottom:20px}
+ .booking-strip{margin-top:-30px}
+ .booking-panel{grid-template-columns:repeat(2,minmax(0,1fr));padding:22px;border-radius:20px;gap:15px}
+ .booking-panel:before{font-size:17px}
+ .booking-panel .pill{grid-column:1/-1}
+ .field{min-width:0}
+ .field input,.field select{min-width:0}
+ .section{padding:76px 0}
+ .section-top{align-items:flex-start}
+ .section h2{font-size:clamp(34px,6vw,44px)}
+ .car-grid{margin-right:-20px;padding:2px 20px 18px 2px;scroll-padding-left:2px}
+ .car-card{flex:0 0 min(78vw,340px)}
+ .feature-grid{grid-template-columns:1fr;gap:28px}
+ .feature-image{height:300px}
+ .feature-copy{max-width:620px}
+ .service-grid{grid-template-columns:1fr}
+ .service{min-height:unset}
+ .footer-main{gap:28px}
+ .footer-links{gap:38px}
+}
+@media(max-width:540px){
+ .wrap{width:calc(100% - 32px)}
+ .header{height:66px}
+ .brand{font-size:21px}
+ .nav{top:65px;left:12px;right:12px}
+ .head-actions .pill{padding:11px 14px;font-size:10px}
+ .menu{width:39px;height:39px;margin-left:0}
+ .hero{width:calc(100% - 14px);height:570px;min-height:530px;border-radius:20px}
+ .hero-photo{border-radius:20px;object-position:62% center}
+ .hero:before{background:linear-gradient(0deg,rgba(9,18,15,.88),rgba(9,18,15,.36) 62%,rgba(9,18,15,.12))}
+ .hero-content{padding-bottom:75px}
+ .hero h1{font-size:clamp(42px,11vw,58px);line-height:1.08}
+ .hero-copy{font-size:12px;line-height:1.75;max-width:330px}
+ .hero-ctas{gap:15px;flex-wrap:wrap;margin-top:22px}
+ .hero-ctas .pill{padding:13px 17px}
+ .textlink{font-size:10px}
+ .hero-stamp{font-size:7px;letter-spacing:.1em}
+ .booking-panel{padding:18px;border-radius:18px;gap:13px}
+ .booking-panel:before{font-size:16px}
+ .field label{font-size:8px;letter-spacing:.06em}
+ .field input,.field select{height:46px;padding:0 10px;font-size:11px}
+ .booking-panel .pill{min-height:47px}
+ .section{padding:66px 0}
+ .section-top{margin-bottom:24px}
+ .section h2,.feature-copy h2{font-size:clamp(32px,9vw,39px)}
+ .section-intro{font-size:12px}
+ .fleet-tabs{overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px;scrollbar-width:none}
+ .fleet-tabs::-webkit-scrollbar{display:none}
+ .tab{white-space:nowrap;flex:0 0 auto}
+ .car-grid{gap:12px;margin-right:-16px;padding-right:16px}
+ .car-card{flex-basis:min(86vw,330px);border-radius:18px}
+ .car-image{height:195px}
+ .car-info{padding:17px}
+ .car-info h3{font-size:19px}
+ .specs{gap:9px}
+ .car-bottom{gap:10px;align-items:center}
+ .car-bottom a{white-space:nowrap;font-size:9px}
+ .fleet-foot{align-items:flex-start;gap:14px}
+ .fleet-foot>span{max-width:230px;line-height:1.6}
+ .feature{padding:54px 0}
+ .feature-image{height:230px;border-radius:18px}
+ .feature-list{gap:12px;line-height:1.6}
+ .service{padding:23px;border-radius:18px}
+ .service h3{font-size:23px}
+ .cta{padding:43px 0}
+ .cta-row{gap:22px}
+ .cta h2{font-size:35px}
+ .cta .pill{white-space:normal;text-align:center}
+ .footer{padding:34px 0 22px}
+ .footer-main{display:block}
+ .footer-links{gap:28px;margin-top:24px}
+ .footer-bottom{line-height:1.6}
+ .modal{padding:10px;align-items:flex-end}
+ .modal-box{width:100%;max-height:92dvh;padding:21px 18px;border-radius:22px 22px 16px 16px;overflow-y:auto}
+ .modal-head{margin-bottom:18px}
+ .modal-head h2{font-size:25px}
+ .form-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .form-grid .field.full{grid-column:1/-1}
+ .form-grid .field input,.form-grid .field select{height:46px;padding:0 11px;font-size:12px}
+ .modal-note{font-size:10px}
+ .modal-submit{position:sticky;bottom:0}
+ .whatsapp{width:47px;height:47px;right:13px;bottom:13px}
+}
+@media(max-width:370px){
+ .wrap{width:calc(100% - 26px)}
+ .head-actions .pill{padding:10px 11px;font-size:9px}
+ .hero h1{font-size:41px}
+ .hero-ctas{align-items:flex-start;flex-direction:column}
+ .booking-panel{padding:15px;gap:11px}
+ .booking-panel:before{font-size:15px}
+ .field input,.field select{font-size:10px;padding:0 8px}
+ .car-card{flex-basis:88vw}
+ .car-image{height:180px}
+ .footer-links{gap:18px}
+ .footer-col a,.footer-col span{font-size:9px}
+ .form-grid{grid-template-columns:1fr}
+ .form-grid .field.full{grid-column:auto}
+}
+@media(orientation:landscape) and (max-height:520px) and (max-width:900px){
+ .hero{height:480px;min-height:440px}
+ .hero-content{padding-bottom:62px}
+ .hero h1{font-size:clamp(38px,7vw,58px)}
+ .modal-box{max-height:88dvh}
+}
+@media(hover:none){
+ .car-card:hover,.service:hover,.pill:hover{transform:none}
+ .car-card:hover .car-image img{transform:none}
+}
+
 </style>
 </head>
 <body>
@@ -227,7 +375,7 @@ body{background:#f8f8f5;color:#171c19}
 <div class="booking-strip wrap"><form class="booking-panel" id="quickForm"><div class="field"><label for="quickType">Rental preference</label><select id="quickType"><option>Self-drive</option><option>Chauffeur-driven</option></select></div><div class="field"><label for="quickStart">Pick-up date</label><input id="quickStart" type="date"></div><div class="field"><label for="quickEnd">Return date</label><input id="quickEnd" type="date"></div><button class="pill dark" type="submit">Check availability <span>↗</span></button></form></div>
 <section class="section fleet" id="fleet"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">Find your perfect fit</div><h2>Explore our vehicles</h2></div><p class="section-intro">From everyday comfort to space for the whole crew. Choose a vehicle and send us your enquiry for availability and a quote.</p></div><div class="fleet-tabs reveal"><button class="tab active" data-filter="all">All vehicles</button><button class="tab" data-filter="sedan">Sedan</button><button class="tab" data-filter="suv">SUV</button><button class="tab" data-filter="utility">Utility</button></div><div class="car-grid" id="carGrid">
 <article class="car-card reveal" data-category="sedan"><div class="car-image"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1100&q=85" alt="Modern executive sedan" loading="lazy"><span class="car-type">Sedan</span></div><div class="car-info"><div class="car-meta">Comfort · Everyday</div><h3>Executive sedan</h3><div class="specs"><span>◉ Air conditioning</span><span>◈ Bluetooth</span><span>◎ 5 seats</span></div><div class="car-bottom"><span class="price">Contact for quote</span><a href="#" class="car-enquire" data-car="Executive sedan">Make request ↗</a></div></div></article>
-<article class="car-card reveal" data-category="suv"><div class="car-image"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1100&q=85" alt="Premium sport utility vehicle" loading="lazy"><span class="car-type">SUV</span></div><div class="car-info"><div class="car-meta">Space · Versatility</div><h3>Premium SUV</h3><div class="specs"><span>◉ Air conditioning</span><span>◈ Spacious</span><span>◎ 5–7 seats</span></div><div class="car-bottom"><span class="price">Contact for quote</span><a href="#" class="car-enquire" data-car="Premium SUV">Make request ↗</a></div></div></article>
+<article class="car-card reveal" data-category="suv"><div class="car-image"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1100&q=85" alt="Premium sport utility vehicle" loading="lazy"><span class="car-type">SUV</span></div><div class="car-info"><div class="car-meta">Space · Versatility</div><h3>Premium SUV</h3><div class="specs"><span>◉ Air conditioning</span><span>◈ Spacious</span><span>◎ 5-7 seats</span></div><div class="car-bottom"><span class="price">Contact for quote</span><a href="#" class="car-enquire" data-car="Premium SUV">Make request ↗</a></div></div></article>
 <article class="car-card reveal" data-category="utility"><div class="car-image"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1100&q=85" alt="Utility pickup truck" loading="lazy"><span class="car-type">Utility</span></div><div class="car-info"><div class="car-meta">Capability · Work</div><h3>Utility pickup</h3><div class="specs"><span>◉ Air conditioning</span><span>◈ Durable</span><span>◎ 5 seats</span></div><div class="car-bottom"><span class="price">Contact for quote</span><a href="#" class="car-enquire" data-car="Utility pickup">Make request ↗</a></div></div></article>
 </div><div class="fleet-foot"><span>Vehicle images are illustrative until the owner's fleet photos are supplied.</span><div class="arrows"><button class="arrow" id="prev" aria-label="Previous vehicles">←</button><button class="arrow" id="next" aria-label="Next vehicles">→</button></div></div></div></section>
 <section class="feature" id="about"><div class="wrap feature-grid"><div class="feature-image reveal"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85" alt="Premium car detail" loading="lazy"></div><div class="feature-copy reveal"><div class="kicker">A smoother way to move</div><h2>Good journeys begin with the right car.</h2><p>Whether you're moving around town, heading out of Asaba, or arranging transport for a special occasion, MOTION makes it easy to ask about the right vehicle for your plans.</p><div class="feature-list"><span>01 · Straightforward booking</span><span>02 · Personal service</span></div><button class="pill dark" data-open>Talk to our team ↗</button></div></div></section>
